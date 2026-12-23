@@ -20,3 +20,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Revision 2026-12-23 pm: ran it; one sentence, proud-before-results stays.
